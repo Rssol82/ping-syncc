@@ -32,13 +32,13 @@ public class PingSyncPlugin extends Plugin {
         for (String target : config.getStringList("targets")) {
             String[] parts = target.split(":");
             if (parts.length != 2) {
-                this.getLogger().warning("Invalid target (use host:port): " + target);
+                this.getLogger().warn("Invalid target (use host:port): " + target);
                 continue;
             }
             try {
                 this.targets.add(new InetSocketAddress(InetAddress.getByName(parts[0].trim()), Integer.parseInt(parts[1].trim())));
             } catch (Exception e) {
-                this.getLogger().warning("Invalid target " + target + ": " + e.getMessage());
+                this.getLogger().warn("Invalid target " + target + ": " + e.getMessage());
             }
         }
 
