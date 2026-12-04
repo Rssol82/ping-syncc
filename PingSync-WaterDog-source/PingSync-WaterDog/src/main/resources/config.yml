@@ -1,0 +1,7 @@
+# سيرفرات PocketMine اللي تبغى توصلها البنق (host:port) - نفس port حق PingSync في PocketMine
+targets:
+  - "127.0.0.1:19135"
+# نفس الـ secret الموجود في config.yml حق بلقن PocketMine
+secret: "CHANGE_ME_TO_SOMETHING_RANDOM"
+# كل كم "tick" يرسل (20 tick = ثانية)
+interval-ticks: 20

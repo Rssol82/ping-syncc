@@ -1,0 +1,5 @@
+name: PingSync
+main: dev.pingsync.PingSyncPlugin
+version: 1.0.0
+author: you
+description: Sends real player ping to PocketMine servers over UDP
